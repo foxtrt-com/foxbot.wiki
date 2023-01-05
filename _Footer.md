@@ -1,1 +1,1 @@
-Footer
+[@Chelsea-Fox](https://github.com/Chelsea-Fox)    |    [Support](https://discord.gg/rNccqTK2V8)
